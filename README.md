@@ -59,3 +59,19 @@ This project includes five unit tests to check:
 Conclusion
 
 This project demonstrates Python classes, object-oriented programming, JSON file handling, and unit testing.
+
+<img width="1229" height="834" alt="Screenshot 2026-12-27 093502" src="https://github.com/user-attachments/assets/2aa3a913-cc62-4af9-b520-4215f1f58898" />
+
+<img width="1326" height="854" alt="Screenshot 2026-12-27 093448" src="https://github.com/user-attachments/assets/44725f35-d2a0-4e03-8732-da85676c00e3" />
+
+
+
+
+
+
+
+
+
+
+
+
